@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /tack.html
+
+Sitemap: https://finstasmide.se/sitemap.xml
